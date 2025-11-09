@@ -1,7 +1,9 @@
-# Fork from: https://github.com/ConsciousML/img-processing-cuda
+# img-processing-cuda
+Fork from: https://github.com/ConsciousML/img-processing-cuda
+
+
 
 # Image Processing with CUDA C++
-
 
 ## Objective
 The objective of this project is to implement from scratch in CUDA C++ various image processing algorithms.
